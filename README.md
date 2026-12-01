@@ -1,6 +1,6 @@
 # Predictability and Its Limits in the Logistic Map
 
-**Harshith Mukesh** · [Read the paper (PDF)](PAPER.pdf)
+**Harshith Mukesh** · [Read the paper (PDF)](logistic_map_paper.pdf)
 
 How far ahead can a chaotic system be predicted? The standard answer is that the prediction horizon is set by the Lyapunov exponent λ:
 
