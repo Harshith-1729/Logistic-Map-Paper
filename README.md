@@ -58,3 +58,8 @@ The `superseded/` folder holds earlier versions kept as a record of how the meth
 | `laminar.py` | `sweep_window_err.py` (first laminar-length measurement) |
 | `sweep_window.py` | `sweep_window_err.py` (same, without error bars) |
 | `analyse.py` | `make_figures.py` (quick ratio summary) |
+
+## Licence
+
+- Code: MIT Licence (see LICENSE)
+- Paper and figures: Creative Commons Attribution 4.0 International, CC BY 4.0 (see LICENSE-CC-BY-4.0.txt)
